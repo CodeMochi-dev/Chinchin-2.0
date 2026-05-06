@@ -1,0 +1,111 @@
+ :root {
+    --primary-red: #d32f2f;
+    --warm-orange: #f57c00;
+    --sun-yellow: #fbc02d;
+    --festive-green: #388e3c;
+    --bright-teal: #00796b;
+    --paper-bg: #fdf5e6;
+    --font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--paper-bg);
+    font-family: var(--font-family);
+    color: #333;
+}
+
+/* Navbar Customization */
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: var(--primary-red);
+    animation: rotateLogo 8s linear infinite;
+    text-decoration: none;
+    display: inline-block;
+}
+
+@keyframes rotateLogo {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #444 !important;
+    transition: color 0.3s ease;
+    margin: 0 5px;
+}
+
+.nav-link:hover {
+    color: var(--primary-red) !important;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+    color: white;
+    padding: 2rem;
+}
+
+.hero h1 {
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+    letter-spacing: -1px;
+}
+
+.btn-custom {
+    padding: 14px 32px;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.btn-custom:hover {
+    transform: scale(1.08) translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Card Customization */
+.card-custom {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all 0.4s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.card-custom img {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.card-custom:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 3rem !important;
+    }
+}

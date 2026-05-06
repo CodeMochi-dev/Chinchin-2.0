@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinchintirapie | Escuela Carnavalera</title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand logo" href="index.html">🎭</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto nav-menu">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Escuela
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+                            <li><a class="dropdown-item" href="organizacion.html">Organización</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Noticias
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="hitos.html">Hitos</a></li>
+                            <li><a class="dropdown-item" href="cronicas.html">Crónicas</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Archivo
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="repositorio.html">Repositorio</a></li>
+                            <li><a class="dropdown-item" href="cedoc.html">CEDOC</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h1 class="display-1 fw-bold mb-4">20 años de carnaval en la calle</h1>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="historia.html" class="btn-custom text-decoration-none" style="background: var(--warm-orange);">Conoce la historia</a>
+                <a href="repositorio.html" class="btn-custom text-decoration-none" style="background: var(--bright-teal);">Explorar archivo</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Grid -->
+    <main class="container my-5 py-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card-custom h-100">
+                    <img src="https://placehold.co/600x400/d32f2f/ffffff?text=Nuestro+Archivo" class="img-fluid" alt="Archivo">
+                    <div class="p-4">
+                        <h3 class="h4 fw-bold">Nuestro Archivo</h3>
+                        <p class="text-muted">Descubre la memoria histórica de nuestra escuela y su trayectoria de dos décadas.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-custom h-100">
+                    <img src="https://placehold.co/600x400/388e3c/ffffff?text=Noticias" class="img-fluid" alt="Noticias">
+                    <div class="p-4">
+                        <h3 class="h4 fw-bold">Noticias y Crónicas</h3>
+                        <p class="text-muted">Lee las últimas novedades y relatos sobre nuestra vida carnavalera en los barrios.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-custom h-100">
+                    <img src="https://placehold.co/600x400/00796b/ffffff?text=Ensayo" class="img-fluid" alt="Ensayo">
+                    <div class="p-4">
+                        <h3 class="h4 fw-bold">Archivo y Ensayo</h3>
+                        <p class="text-muted">Espacio de reflexión y documentación sobre el arte callejero y la cultura popular.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="Script.js"></script>
+</body>
+</html>
